@@ -22,7 +22,7 @@ sentence-transformers==2.2.2
 # Model Frameworks
 torch==2.1.1
 tensorflow==2.15.0
-transformers==4.35.2
+transformers==4.53.0
 
 # Browser Automation (Headless)
 playwright==1.40.0
