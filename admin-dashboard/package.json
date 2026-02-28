@@ -19,7 +19,7 @@
         "react-dom": "^18.2.0",
         "react-router-dom": "^6.20.0",
         "firebase": "^10.6.0",
-        "vega": "^5.25.0",
+        "vega": "^6.2.0",
         "vega-lite": "^5.17.0",
         "react-vega": "^7.7.0",
         "framer-motion": "^10.16.0",
